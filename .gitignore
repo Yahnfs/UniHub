@@ -1,0 +1,20 @@
+# Dependências e builds
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Banco local e segredos
+*.db
+*.db-wal
+*.db-shm
+.env
+
+# Documento interno da equipe (não publicar)
+documentos_do_projeto/*Diagnostico*
+
+# Arquivos temporários do Office
+~$*
